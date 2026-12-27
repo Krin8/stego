@@ -1,0 +1,197 @@
+groups,version,names,patients,liver,spleen,right kidney,left kidney,mean of 4
+384,"STEGO, vote of three","without labels, coarse to fine",103,73.6941,72.6803,68.9232,67.5661,70.7159
+384,"STEGO, training 1","without labels, coarse to fine",103,70.5428,73.0678,67.5314,65.8571,69.2498
+384,"STEGO, one training (average of three)","without labels, coarse to fine",103,69.4904,66.8391,65.9233,65.6836,66.9841
+384,"STEGO, training 2","without labels, coarse to fine",103,68.426,71.4228,62.4191,65.0944,66.8406
+384,"STEGO, training 3","without labels, coarse to fine",103,69.5022,56.0265,67.8195,66.0993,64.8619
+384,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,68.9094,66.4062,57.363,42.195,58.7184
+384,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,67.6496,63.8861,59.4412,43.0858,58.5157
+384,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,66.2945,65.182,56.7132,43.0705,57.815
+384,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,67.0697,60.6109,61.8557,41.4716,57.752
+384,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,66.1136,66.4149,51.0165,46.0409,57.3965
+384,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,64.6037,65.9251,50.8252,45.5811,56.7338
+384,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,65.1444,65.236,50.3722,43.9244,56.1693
+384,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,66.7416,66.4156,44.7039,46.295,56.039
+384,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,65.6133,64.6025,47.0451,43.3334,55.1486
+384,"K-means + 3D formula, start 1","without labels, sure groups first",103,65.8132,58.5547,53.2257,39.3111,54.2262
+384,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,65.8117,47.9917,51.5177,49.4651,53.6965
+384,"K-means + 3D formula, start 1","without labels, coarse to fine",103,63.6809,64.5599,46.836,38.8957,53.4931
+384,"STEGO, vote of three",from labels,103,80.9918,73.1453,67.6992,67.6286,72.3662
+384,"STEGO, training 1",from labels,103,79.4667,72.693,67.2003,66.3063,71.4166
+384,"STEGO, training 3",from labels,103,80.3714,72.118,66.3386,65.9406,71.1922
+384,"STEGO, one training (average of three)",from labels,103,79.5788,72.6071,66.2502,65.9781,71.1036
+384,"STEGO, training 2",from labels,103,78.8982,73.0103,65.2118,65.6875,70.702
+384,"K-means + 3D formula, new inputs, start 1",from labels,103,76.2615,66.7076,61.8557,57.9229,65.6869
+384,"K-means + 3D formula, new inputs, vote of three",from labels,103,76.8961,66.6851,60.6102,58.0835,65.5687
+384,"K-means + 3D formula, new inputs, start 3",from labels,103,76.6822,66.2364,60.9454,56.6872,65.1378
+384,"K-means + 3D formula, new inputs, start 2",from labels,103,76.3088,65.6344,58.9718,55.7307,64.1614
+384,"K-means + 3D formula, stronger position, start 1",from labels,103,76.8776,64.1659,60.1196,54.3431,63.8765
+384,"K-means + 3D formula, start 1",from labels,103,76.673,64.4531,57.9994,54.6987,63.4561
+256,"STEGO, vote of three","without labels, coarse to fine",103,74.0192,72.9437,67.2602,62.7764,69.2499
+256,"STEGO, training 2","without labels, coarse to fine",103,68.1741,72.9713,65.4721,62.1235,67.1853
+256,"STEGO, training 1","without labels, coarse to fine",103,69.6036,73.1639,63.4756,59.8019,66.5112
+256,"STEGO, one training (average of three)","without labels, coarse to fine",103,68.1387,67.7444,65.7144,61.0629,65.6651
+256,"STEGO, training 3","without labels, coarse to fine",103,66.6384,57.098,68.1954,61.2633,63.2988
+256,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,65.0827,65.8611,47.7723,47.135,56.4628
+256,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,66.0108,65.8039,48.2815,42.203,55.5748
+256,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,66.8358,65.0449,47.9884,41.342,55.3028
+256,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,66.0701,59.1839,44.129,49.279,54.6655
+256,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,65.1353,62.964,48.7843,41.5119,54.5989
+256,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,66.9764,64.4747,45.5997,40.7223,54.4433
+256,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,66.1337,58.6022,50.5334,41.342,54.1528
+256,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,66.0816,64.4747,43.981,40.7223,53.8149
+256,"K-means + 3D formula, start 1","without labels, coarse to fine",103,64.0472,64.4233,44.7462,40.016,53.3082
+256,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,68.0843,54.1203,48.1301,42.2071,53.1355
+256,"K-means + 3D formula, start 1","without labels, sure groups first",103,63.5826,63.4602,44.5476,40.7399,53.0826
+256,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,66.015,43.8345,48.1138,39.5669,49.3826
+256,"STEGO, vote of three",from labels,103,81.0849,73.0975,65.9939,66.4685,71.6612
+256,"STEGO, training 3",from labels,103,80.3414,72.2028,66.7754,65.2666,71.1466
+256,"STEGO, training 2",from labels,103,78.813,72.9713,63.8667,64.9768,70.157
+256,"STEGO, one training (average of three)",from labels,103,79.5006,72.7793,64.3106,63.5862,70.0442
+256,"STEGO, training 1",from labels,103,79.3474,73.1639,62.2898,60.5152,68.8291
+256,"K-means + 3D formula, new inputs, vote of three",from labels,103,75.5652,66.4436,48.2475,55.0658,61.3305
+256,"K-means + 3D formula, new inputs, start 1",from labels,103,74.8008,65.8611,47.7842,54.8598,60.8265
+256,"K-means + 3D formula, new inputs, start 3",from labels,103,75.3134,64.5317,50.1739,47.1499,59.2922
+256,"K-means + 3D formula, new inputs, start 2",from labels,103,75.5344,65.0449,50.5334,45.7418,59.2136
+256,"K-means + 3D formula, stronger position, start 1",from labels,103,76.0993,64.4747,52.2796,43.8683,59.1805
+256,"K-means + 3D formula, start 1",from labels,103,74.9643,64.4233,47.6119,42.2042,57.3009
+192,"STEGO, vote of three","without labels, coarse to fine",103,74.6708,72.7132,64.7174,54.0541,66.5389
+192,"STEGO, training 1","without labels, coarse to fine",103,72.3465,73.1156,63.6728,52.5299,65.4162
+192,"STEGO, training 2","without labels, coarse to fine",103,67.6076,72.8665,55.5365,55.357,62.8419
+192,"STEGO, one training (average of three)","without labels, coarse to fine",103,69.2265,67.649,57.5913,51.394,61.4652
+192,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,65.8357,65.8803,47.944,46.7912,56.6128
+192,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,72.1544,61.3016,48.2549,44.7219,56.6082
+192,"STEGO, training 3","without labels, coarse to fine",103,67.7254,56.965,53.5645,46.2949,56.1374
+192,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,69.0396,60.5591,45.2816,48.9632,55.9609
+192,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,65.8612,65.8035,48.3313,41.7881,55.446
+192,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,66.7237,64.9049,48.1369,38.3962,54.5404
+192,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,64.9093,62.8769,48.9163,41.1301,54.4582
+192,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,67.4846,63.4065,45.2228,40.3722,54.1215
+192,"K-means + 3D formula, start 1","without labels, coarse to fine",103,65.3378,64.3355,44.8886,40.4601,53.7555
+192,"K-means + 3D formula, start 1","without labels, sure groups first",103,67.0397,63.3841,43.9596,40.4601,53.7109
+192,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,64.3574,63.4065,45.2228,40.3722,53.3397
+192,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,68.6258,54.3681,46.54,38.3962,51.9825
+192,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,68.4997,42.5836,44.2693,39.1856,48.6346
+192,"STEGO, vote of three",from labels,103,80.9238,72.9233,63.9368,61.8917,69.9189
+192,"STEGO, training 1",from labels,103,79.1884,73.1156,62.4833,57.856,68.1608
+192,"STEGO, training 2",from labels,103,79.2015,72.8665,53.4323,61.0873,66.6469
+192,"STEGO, one training (average of three)",from labels,103,79.3358,72.7062,55.9976,56.7513,66.1977
+192,"STEGO, training 3",from labels,103,79.6174,72.1365,52.0772,51.3105,63.7854
+192,"K-means + 3D formula, new inputs, vote of three",from labels,103,75.5671,66.2548,48.3968,51.9424,60.5403
+192,"K-means + 3D formula, new inputs, start 1",from labels,103,74.9418,65.8803,47.944,50.7724,59.8846
+192,"K-means + 3D formula, new inputs, start 2",from labels,103,74.8157,64.9049,48.7303,46.5523,58.7508
+192,"K-means + 3D formula, new inputs, start 3",from labels,103,74.99,64.4535,48.3622,44.3832,58.0472
+192,"K-means + 3D formula, stronger position, start 1",from labels,103,74.9715,63.4065,44.8698,43.6361,56.721
+192,"K-means + 3D formula, start 1",from labels,103,74.9261,64.3355,44.8329,42.0701,56.5411
+128,"STEGO, training 1","without labels, coarse to fine",103,72.0346,72.8945,44.4543,49.7837,59.7918
+128,"STEGO, vote of three","without labels, coarse to fine",103,74.6646,72.5437,44.9846,44.9828,59.2939
+128,"STEGO, one training (average of three)","without labels, coarse to fine",103,69.2935,67.5045,44.5199,44.0778,56.3489
+128,"STEGO, training 3","without labels, coarse to fine",103,66.1057,56.7914,53.1864,45.3443,55.3569
+128,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,73.6191,65.9834,39.9174,40.898,55.1045
+128,"STEGO, training 2","without labels, coarse to fine",103,69.74,72.8276,35.919,37.1055,53.898
+128,"K-means + 3D formula, start 1","without labels, coarse to fine",103,62.5513,64.4741,44.6059,40.5585,53.0475
+128,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,67.8099,63.7103,39.9468,40.4048,52.9679
+128,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,64.7729,66.0254,39.9116,40.6494,52.8398
+128,"K-means + 3D formula, start 1","without labels, sure groups first",103,66.464,64.4741,39.397,40.5585,52.7234
+128,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,66.4797,63.7103,39.9468,40.4048,52.6354
+128,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,70.3066,64.2274,33.8094,35.7107,51.0135
+128,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,64.4175,64.2274,33.8094,35.7107,49.5412
+128,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,72.7931,65.9773,26.428,27.8065,48.2512
+128,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,64.1321,63.0111,28.4264,34.0455,47.4038
+128,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,74.1587,49.8683,30.4431,34.0455,47.1289
+128,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,65.3486,65.9773,26.4274,27.8039,46.3893
+128,"STEGO, training 3",from labels,103,79.5703,71.9252,52.1544,50.4951,63.5362
+128,"STEGO, training 1",from labels,103,77.8398,72.8945,46.5544,50.0255,61.8286
+128,"STEGO, vote of three",from labels,103,81.0284,72.912,46.187,45.3224,61.3625
+128,"STEGO, one training (average of three)",from labels,103,78.8444,72.5491,44.2912,45.8806,60.3913
+128,"K-means + 3D formula, new inputs, vote of three",from labels,103,74.6422,66.0415,43.4035,43.8592,56.9866
+128,"K-means + 3D formula, stronger position, start 1",from labels,103,75.0553,63.7103,47.0046,40.4048,56.5437
+128,"K-means + 3D formula, start 1",from labels,103,74.7092,64.4741,44.6059,40.5585,56.0869
+128,"STEGO, training 2",from labels,103,79.123,72.8276,34.1647,37.1213,55.8091
+128,"K-means + 3D formula, new inputs, start 2",from labels,103,74.463,64.2274,33.8094,35.7107,52.0526
+128,"K-means + 3D formula, new inputs, start 1",from labels,103,74.7552,65.9773,31.277,32.0703,51.02
+128,"K-means + 3D formula, new inputs, start 3",from labels,103,74.906,63.0111,30.4364,34.0455,50.5997
+96,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,69.801,63.6683,37.4163,40.5649,52.8626
+96,"STEGO, training 1","without labels, coarse to fine",103,73.482,72.8144,12.8915,34.1504,48.3346
+96,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,69.0322,63.6683,17.9316,40.5649,47.7992
+96,"STEGO, training 2","without labels, coarse to fine",103,68.6137,72.7659,15.7141,32.3173,47.3528
+96,"STEGO, vote of three","without labels, coarse to fine",103,76.4686,72.4113,3.0615,36.0957,47.0093
+96,"STEGO, one training (average of three)","without labels, coarse to fine",103,71.7694,67.4371,12.341,32.5288,46.0191
+96,"K-means + 3D formula, start 1","without labels, coarse to fine",103,69.1212,64.4132,13.3166,31.464,44.5787
+96,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,70.669,64.1006,9.5199,27.7954,43.0212
+96,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,72.7634,66.676,0.0712,30.1138,42.4061
+96,"STEGO, training 3","without labels, coarse to fine",103,73.2126,56.7309,8.4175,31.1187,42.3699
+96,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,64.3658,64.1006,9.5185,27.7954,41.4451
+96,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,71.7282,65.9299,3.5588,23.4584,41.1688
+96,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,66.5986,66.5304,0.7303,30.5814,41.1102
+96,"K-means + 3D formula, start 1","without labels, sure groups first",103,66.3053,64.4132,0.5781,31.464,40.6902
+96,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,67.6503,65.9299,3.5469,23.4584,40.1464
+96,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,64.9451,62.9903,0.0,30.4063,39.5854
+96,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,74.5106,49.8498,0.0121,30.4063,38.6947
+96,"K-means + 3D formula, stronger position, start 1",from labels,103,76.4557,63.6683,44.5143,40.5649,56.3008
+96,"STEGO, training 1",from labels,103,78.5424,72.8144,18.4579,44.4613,53.569
+96,"STEGO, vote of three",from labels,103,80.2941,72.9185,11.395,44.3557,52.2408
+96,"STEGO, training 2",from labels,103,78.7662,72.7659,20.1783,34.7145,51.6062
+96,"STEGO, one training (average of three)",from labels,103,78.9731,72.4628,15.8036,36.8003,51.0099
+96,"STEGO, training 3",from labels,103,79.6106,71.808,8.7745,31.2252,47.8546
+96,"K-means + 3D formula, start 1",from labels,103,75.3952,64.4132,11.7278,31.464,45.75
+96,"K-means + 3D formula, new inputs, start 2",from labels,103,74.6493,64.1006,10.0108,27.7954,44.139
+96,"K-means + 3D formula, new inputs, vote of three",from labels,103,75.8214,66.6366,4.9118,26.541,43.4777
+96,"K-means + 3D formula, new inputs, start 3",from labels,103,75.9704,62.9903,3.8073,29.6765,43.1111
+96,"K-means + 3D formula, new inputs, start 1",from labels,103,76.0468,65.9299,4.9322,24.3479,42.8142
+64,"STEGO, training 1","without labels, coarse to fine",103,78.2983,72.7759,0.0,33.6423,46.1791
+64,"STEGO, vote of three","without labels, coarse to fine",103,77.84,72.2942,0.0,30.6844,45.2047
+64,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,76.2538,66.5521,0.1072,30.1947,43.2769
+64,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,76.4808,65.9715,3.5712,23.5673,42.3977
+64,"STEGO, one training (average of three)","without labels, coarse to fine",103,74.6033,66.6716,0.0,27.4941,42.1923
+64,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,73.1362,62.8667,0.0151,30.6435,41.6654
+64,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,72.9934,62.8667,0.0,30.6435,41.6259
+64,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,73.2836,65.9715,3.5537,23.5673,41.594
+64,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,72.9244,65.9172,0.755,26.2358,41.4581
+64,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,75.9282,51.3093,9.5692,26.8057,40.9031
+64,"STEGO, training 3","without labels, coarse to fine",103,76.3025,56.6329,0.0,29.0431,40.4946
+64,"STEGO, training 2","without labels, coarse to fine",103,69.2092,70.606,0.0,19.7969,39.903
+64,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,73.3563,40.6809,15.4669,27.5599,39.266
+64,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,71.926,51.2116,9.5663,23.1898,38.9734
+64,"K-means + 3D formula, start 1","without labels, coarse to fine",103,72.0141,50.8483,1.6015,26.962,37.8565
+64,"K-means + 3D formula, start 1","without labels, sure groups first",103,69.6176,45.7191,7.333,26.962,37.4079
+64,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,76.1224,49.0621,18.0344,0.0,35.8047
+64,"K-means + 3D formula, stronger position, start 1",from labels,103,76.7407,58.5048,39.4378,25.8636,50.1368
+64,"STEGO, vote of three",from labels,103,80.1429,72.8155,6.5598,30.8041,47.5806
+64,"STEGO, training 1",from labels,103,78.2983,72.7759,4.2046,33.6423,47.2303
+64,"STEGO, one training (average of three)",from labels,103,78.8611,71.6932,4.2711,29.7662,46.1479
+64,"STEGO, training 3",from labels,103,79.5914,71.6975,4.0535,29.0431,46.0964
+64,"STEGO, training 2",from labels,103,78.6935,70.606,4.5553,26.6133,45.117
+64,"K-means + 3D formula, start 1",from labels,103,75.5706,59.1192,11.4234,29.1404,43.8134
+64,"K-means + 3D formula, new inputs, start 1",from labels,103,76.4808,65.9715,4.9608,24.4635,42.9692
+64,"K-means + 3D formula, new inputs, vote of three",from labels,103,76.1145,66.6885,5.6619,22.6403,42.7763
+64,"K-means + 3D formula, new inputs, start 3",from labels,103,76.358,62.8667,2.5671,29.287,42.7697
+64,"K-means + 3D formula, new inputs, start 2",from labels,103,75.9282,59.3158,11.2444,23.2947,42.4458
+32,"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,76.9586,0.5987,6.2139,19.5321,25.8259
+32,"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,76.2773,0.6119,0.0141,24.0546,25.2395
+32,"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,76.002,0.1996,0.0125,23.4485,24.9156
+32,"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,76.3786,0.067,0.0109,22.5701,24.7567
+32,"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,75.826,0.4046,0.0211,21.076,24.3319
+32,"K-means + 3D formula, start 1","without labels, sure groups first",103,75.7713,0.001,0.0069,16.4738,23.0633
+32,"STEGO, training 1","without labels, coarse to fine",103,78.3017,11.3106,0.0,0.0,22.4031
+32,"STEGO, one training (average of three)","without labels, coarse to fine",103,78.414,3.7702,0.0,0.0,20.5461
+32,"STEGO, vote of three","without labels, coarse to fine",103,80.0994,0.0,0.0,0.0,20.0249
+32,"STEGO, training 3","without labels, coarse to fine",103,78.5317,0.0,0.0,0.0,19.6329
+32,"STEGO, training 2","without labels, coarse to fine",103,78.4087,0.0,0.0,0.0,19.6022
+32,"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,76.9586,0.0,0.0,0.0,19.2397
+32,"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,76.3786,0.0,0.0,0.0,19.0947
+32,"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,76.2773,0.0,0.0,0.0,19.0693
+32,"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,75.993,0.0,0.0,0.0,18.9983
+32,"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,75.826,0.0,0.0,0.0,18.9565
+32,"K-means + 3D formula, start 1","without labels, coarse to fine",103,75.0607,0.0,0.0,0.0,18.7652
+32,"STEGO, vote of three",from labels,103,79.7696,52.2032,0.0115,8.3239,35.077
+32,"STEGO, training 1",from labels,103,78.3017,51.3951,0.0192,7.9964,34.4281
+32,"STEGO, one training (average of three)",from labels,103,78.414,47.3205,0.0147,8.1759,33.4813
+32,"STEGO, training 2",from labels,103,78.4087,48.1041,0.0121,6.0332,33.1395
+32,"STEGO, training 3",from labels,103,78.5317,42.4625,0.0128,10.4981,32.8762
+32,"K-means + 3D formula, new inputs, start 2",from labels,103,75.826,43.9144,6.1107,2.1435,31.9987
+32,"K-means + 3D formula, new inputs, start 3",from labels,103,76.2773,42.3575,0.0436,5.5837,31.0655
+32,"K-means + 3D formula, new inputs, start 1",from labels,103,76.3786,39.3871,0.0326,4.3501,30.0371
+32,"K-means + 3D formula, new inputs, vote of three",from labels,103,76.0236,39.7427,0.0549,2.8154,29.6591
+32,"K-means + 3D formula, stronger position, start 1",from labels,103,76.9586,23.7311,12.3241,0.8945,28.4771
+32,"K-means + 3D formula, start 1",from labels,103,75.7713,24.2202,1.4808,2.2845,25.9392

@@ -1,0 +1,8 @@
+{
+  "work_folder": "~/stego_work",
+  "image_folder": "~/amos22/images",
+  "label_folder": "~/amos22/labels",
+  "biomedclip_folder": "~/biomedclip",
+  "patients_csv": "patients.csv",
+  "threads": 4
+}

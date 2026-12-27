@@ -1,0 +1,97 @@
+version,names,patients,liver,spleen,right kidney,left kidney,mean of 4
+"STEGO, vote of three","without labels, coarse to fine",103,73.6941,72.6803,68.9232,67.5661,70.7159
+"STEGO, training 1","without labels, coarse to fine",103,70.5428,73.0678,67.5314,65.8571,69.2498
+"STEGO, one training (average of three)","without labels, coarse to fine",103,69.4904,66.8391,65.9233,65.6836,66.9841
+"STEGO, training 2","without labels, coarse to fine",103,68.426,71.4228,62.4191,65.0944,66.8406
+"STEGO, training 3","without labels, coarse to fine",103,69.5022,56.0265,67.8195,66.0993,64.8619
+"K-means + 3D formula, stronger position, body map, adapting, vote of three","without labels, sure groups first",103,68.2016,64.3292,60.3129,45.5304,59.5935
+"K-means + 3D formula, stronger position, vote of three","without labels, sure groups first",103,69.7079,64.8924,59.8448,41.0302,58.8688
+"K-means + 3D formula, new inputs, vote of three","without labels, sure groups first",103,68.9094,66.4062,57.363,42.195,58.7184
+"K-means + 3D formula, stronger position, start 1","without labels, sure groups first",103,67.6496,63.8861,59.4412,43.0858,58.5157
+"K-means + 3D formula, stronger position, body map, adapting, start 3","without labels, sure groups first",103,65.3717,62.5744,59.4932,44.5069,57.9866
+"K-means + 3D formula, stronger position, body map, adapting, start 1","without labels, sure groups first",103,65.4105,61.9551,57.6185,46.8457,57.9574
+"K-means + 3D formula, stronger position, start 3","without labels, sure groups first",103,67.2441,64.0533,59.4285,40.5808,57.8267
+"K-means + 3D formula, new inputs, start 2","without labels, sure groups first",103,66.2945,65.182,56.7132,43.0705,57.815
+"K-means + 3D formula, new inputs, start 1","without labels, sure groups first",103,67.0697,60.6109,61.8557,41.4716,57.752
+"K-means + 3D formula, new inputs, vote of three","without labels, coarse to fine",103,66.1136,66.4149,51.0165,46.0409,57.3965
+"K-means + 3D formula, stronger position, one start (average of three)","without labels, sure groups first",103,67.377,61.9552,58.633,41.2702,57.3089
+"K-means + 3D formula, stronger position, body map, adapting, one start (average of three)","without labels, sure groups first",103,65.5661,60.3216,58.2285,44.3554,57.1179
+"K-means + 3D formula, body map, adapting, start 3","without labels, sure groups first",103,66.5664,61.5861,55.8307,44.2316,57.0537
+"K-means + 3D formula, stronger position, average of three soft maps","without labels, sure groups first",103,76.2016,51.1422,55.7675,44.7973,56.9771
+"K-means + 3D formula, new inputs, start 3","without labels, coarse to fine",103,64.6037,65.9251,50.8252,45.5811,56.7338
+"K-means + 3D formula, stronger position, start 3","without labels, coarse to fine",103,67.9631,64.8351,50.7065,43.1617,56.6666
+"K-means + 3D formula, start 3","without labels, sure groups first",103,66.3465,63.2729,55.7752,40.6195,56.5036
+"K-means + 3D formula, new inputs, one start (average of three)","without labels, sure groups first",103,66.392,57.9282,56.6955,44.6691,56.4212
+"K-means + 3D formula, new inputs, one start (average of three)","without labels, coarse to fine",103,65.4965,65.8589,48.6337,45.2668,56.314
+"K-means + 3D formula, stronger position, vote of three","without labels, coarse to fine",103,69.0869,65.0163,46.9684,43.932,56.2509
+"K-means + 3D formula, new inputs, start 2","without labels, coarse to fine",103,65.1444,65.236,50.3722,43.9244,56.1693
+"K-means + 3D formula, stronger position, start 2","without labels, coarse to fine",103,68.1208,64.4252,48.5202,43.4427,56.1272
+"K-means + 3D formula, new inputs, start 1","without labels, coarse to fine",103,66.7416,66.4156,44.7039,46.295,56.039
+"K-means + 3D formula, stronger position, one start (average of three)","without labels, coarse to fine",103,67.2324,64.6209,48.7573,43.3126,55.9808
+"K-means + 3D formula, vote of three","without labels, sure groups first",103,68.3323,62.0993,51.417,40.6037,55.6131
+"K-means + 3D formula, stronger position, start 2","without labels, sure groups first",103,67.2373,57.9262,57.0293,40.1441,55.5842
+"K-means + 3D formula, stronger position, body map, adapting, start 2","without labels, sure groups first",103,65.9161,56.4351,57.5738,41.7135,55.4096
+"K-means + 3D formula, stronger position, body map, adapting, vote of three","without labels, coarse to fine",103,69.6673,64.3713,43.3687,43.5715,55.2447
+"K-means + 3D formula, stronger position, start 1","without labels, coarse to fine",103,65.6133,64.6025,47.0451,43.3334,55.1486
+"K-means + 3D formula, body map, adapting, vote of three","without labels, sure groups first",103,68.6182,57.1196,52.4624,41.8615,55.0154
+"K-means + 3D formula, body map, adapting, one start (average of three)","without labels, sure groups first",103,65.5165,56.877,53.0854,43.1994,54.6696
+"K-means + 3D formula, body map, adapting, vote of three","without labels, coarse to fine",103,67.7329,64.073,46.1082,40.416,54.5825
+"K-means + 3D formula, stronger position, body map, adapting, start 1","without labels, coarse to fine",103,64.8993,63.5761,46.4118,43.2496,54.5342
+"K-means + 3D formula, average of three soft maps","without labels, sure groups first",103,75.398,45.6668,51.5124,44.4542,54.2578
+"K-means + 3D formula, start 1","without labels, sure groups first",103,65.8132,58.5547,53.2257,39.3111,54.2262
+"K-means + 3D formula, body map, adapting, start 1","without labels, sure groups first",103,66.2153,53.6985,52.5839,43.9455,54.1108
+"K-means + 3D formula, body map, adapting, start 2","without labels, coarse to fine",103,63.9802,63.5657,45.9481,42.5381,54.008
+"K-means + 3D formula, one start (average of three)","without labels, sure groups first",103,65.6856,56.6692,53.14,40.1184,53.9033
+"K-means + 3D formula, stronger position, body map, adapting, one start (average of three)","without labels, coarse to fine",103,65.928,62.8889,44.4332,42.3461,53.8991
+"K-means + 3D formula, start 2","without labels, coarse to fine",103,63.6562,64.314,44.9452,42.5439,53.8648
+"K-means + 3D formula, stronger position, body map, adapting, start 2","without labels, coarse to fine",103,64.4465,62.9892,45.5446,42.4447,53.8562
+"K-means + 3D formula, body map, adapting, start 1","without labels, coarse to fine",103,66.3891,61.1774,45.2865,42.4387,53.8229
+"K-means + 3D formula, body map, adapting, one start (average of three)","without labels, coarse to fine",103,65.3743,62.6824,45.547,41.6525,53.8141
+"K-means + 3D formula, new inputs, start 3","without labels, sure groups first",103,65.8117,47.9917,51.5177,49.4651,53.6965
+"K-means + 3D formula, vote of three","without labels, coarse to fine",103,64.5987,64.456,46.9109,38.7997,53.6913
+"K-means + 3D formula, body map, adapting, start 3","without labels, coarse to fine",103,65.7536,63.3043,45.4063,39.9807,53.6112
+"K-means + 3D formula, one start (average of three)","without labels, coarse to fine",103,64.2062,64.3679,45.3608,40.0517,53.4966
+"K-means + 3D formula, start 1","without labels, coarse to fine",103,63.6809,64.5599,46.836,38.8957,53.4931
+"K-means + 3D formula, stronger position, average of three soft maps","without labels, coarse to fine",103,74.5128,50.7988,44.5271,43.8714,53.4275
+"K-means + 3D formula, stronger position, body map, adapting, start 3","without labels, coarse to fine",103,68.4383,62.1013,41.3433,41.3442,53.3068
+"K-means + 3D formula, start 3","without labels, coarse to fine",103,65.2815,64.2298,44.3011,38.7155,53.132
+"K-means + 3D formula, body map, adapting, start 2","without labels, sure groups first",103,63.7678,55.3463,50.8415,41.4211,52.8442
+"Plain K-means, 384 groups","without labels, coarse to fine",103,61.8771,54.3824,47.4182,40.851,51.1322
+"K-means + 3D formula, average of three soft maps","without labels, coarse to fine",103,72.3883,49.5466,41.6585,40.9219,51.1288
+"K-means + 3D formula, start 2","without labels, sure groups first",103,64.8971,48.1798,50.4189,40.4245,50.9801
+"Plain K-means, 384 groups","without labels, sure groups first",103,61.8972,50.1255,48.7455,40.0516,50.2049
+"STEGO, vote of three",from labels,103,80.9918,73.1453,67.6992,67.6286,72.3662
+"STEGO, training 1",from labels,103,79.4667,72.693,67.2003,66.3063,71.4166
+"STEGO, training 3",from labels,103,80.3714,72.118,66.3386,65.9406,71.1922
+"STEGO, one training (average of three)",from labels,103,79.5788,72.6071,66.2502,65.9781,71.1036
+"STEGO, training 2",from labels,103,78.8982,73.0103,65.2118,65.6875,70.702
+"K-means + 3D formula, new inputs, start 1",from labels,103,76.2615,66.7076,61.8557,57.9229,65.6869
+"K-means + 3D formula, new inputs, vote of three",from labels,103,76.8961,66.6851,60.6102,58.0835,65.5687
+"K-means + 3D formula, new inputs, start 3",from labels,103,76.6822,66.2364,60.9454,56.6872,65.1378
+"K-means + 3D formula, new inputs, one start (average of three)",from labels,103,76.4175,66.1928,60.591,56.7803,64.9954
+"K-means + 3D formula, stronger position, body map, adapting, vote of three",from labels,103,77.0602,64.889,60.4511,57.3367,64.9343
+"K-means + 3D formula, stronger position, vote of three",from labels,103,77.4957,65.0646,59.9423,55.1788,64.4204
+"K-means + 3D formula, vote of three",from labels,103,77.1108,65.0163,59.3673,55.3265,64.2052
+"K-means + 3D formula, new inputs, start 2",from labels,103,76.3088,65.6344,58.9718,55.7307,64.1614
+"K-means + 3D formula, body map, adapting, vote of three",from labels,103,76.9801,63.9609,59.328,56.1984,64.1169
+"K-means + 3D formula, stronger position, body map, adapting, start 1",from labels,103,76.584,64.063,60.1817,55.6029,64.1079
+"K-means + 3D formula, stronger position, start 1",from labels,103,76.8776,64.1659,60.1196,54.3431,63.8765
+"K-means + 3D formula, stronger position, body map, adapting, one start (average of three)",from labels,103,76.4952,63.5288,58.6086,55.877,63.6274
+"K-means + 3D formula, stronger position, start 3",from labels,103,76.9296,64.7464,59.3483,53.398,63.6056
+"K-means + 3D formula, body map, adapting, start 3",from labels,103,76.8586,63.3043,58.7745,55.4092,63.5866
+"K-means + 3D formula, stronger position, one start (average of three)",from labels,103,76.9663,64.4966,58.8324,53.9005,63.5489
+"K-means + 3D formula, stronger position, body map, adapting, start 2",from labels,103,76.5867,63.276,57.5738,56.7005,63.5342
+"K-means + 3D formula, start 3",from labels,103,76.949,64.4347,58.9014,53.6806,63.4915
+"K-means + 3D formula, start 1",from labels,103,76.673,64.4531,57.9994,54.6987,63.4561
+"K-means + 3D formula, stronger position, body map, adapting, start 3",from labels,103,76.315,63.2473,58.0704,55.3277,63.2401
+"K-means + 3D formula, one start (average of three)",from labels,103,76.7069,64.509,57.3236,54.2198,63.1898
+"K-means + 3D formula, stronger position, start 2",from labels,103,77.0918,64.5774,57.0293,53.9604,63.1647
+"K-means + 3D formula, body map, adapting, one start (average of three)",from labels,103,76.5139,63.4985,57.3506,54.9611,63.081
+"K-means + 3D formula, body map, adapting, start 2",from labels,103,76.2908,63.3249,56.8032,55.5354,62.9886
+"K-means + 3D formula, body map, adapting, start 1",from labels,103,76.3924,63.8664,56.4742,53.9388,62.6679
+"K-means + 3D formula, start 2",from labels,103,76.4987,64.6393,55.0698,54.2801,62.622
+"K-means + 3D formula, average of three soft maps",from labels,103,76.6613,53.2541,55.2204,53.4206,59.6391
+"Plain K-means, 384 groups",from labels,103,73.7694,56.5198,55.6513,52.3952,59.5839
+"K-means + 3D formula, stronger position, average of three soft maps",from labels,103,76.8642,54.0721,55.5131,51.5919,59.5103
+"Plain K-means, 256 groups",from labels,103,73.0809,54.8857,47.2661,50.3796,56.4031
+"Plain K-means, 96 groups",from labels,103,72.6225,61.5726,7.924,27.9745,42.5234
